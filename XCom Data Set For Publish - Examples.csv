@@ -1,0 +1,117 @@
+Prompt,Utterance,Asr Error Likely,Classification,Fixed Term,Actual Intent,Explaination,Context Support,Phonetic Bridge,Non Phonetic Bridge,ASR Correction Usefulness,ASR Correction Impact,Performance On Real IVR Agents
+Would you like to pay your bill?,Mobile,no,KEEP, ,Go to mobile department to pay bill,"The user wants to pay the bill in the mobile department, not in the internet/TV department.","Popular User Behavior on Node, General Businesss, Account Billing Info., Conversation Trajectory",,,Intent Recovery,Help Future Developments,Fix No-Match error
+"In a few words, what’s the issue you’re calling about?",adding a tear to my existing account,yes,KEEP,adding a tier to my existing account,add features to account,"But since adding, exsiting, account these keywords are correct, a reasonable IVR should be able to detect intent correctly. We can not use full conversation to determine if user actually said tier.",General Businesss,"tear
+tier",,Not Helping,No Impact,No Impact
+"In a few words, what’s the issue you’re calling about?",add fidgets,yes,FIX,add features,add features to account,"The user retried on the same prompt node with features, which makes more sense",Conversation Trajectory,"fidgets
+features",,Intent Stablization,Help Future Developments,No Impact
+"In a few words, what’s the issue you’re calling about?",checked my care,yes,FIX,customer care,"customer service, agent","Only with the help of conversation trajectory, can we find and confirm the fix is correct.","Conversation Trajectory, Expected Options from Fallback Intents","checked my care
+cusomter care",,Intent Recovery,Fix Wrong Logic,Fix Wrong Logic
+"In a few words, what’s the issue you’re calling about?",activate my bill,yes,FIX,I'd like to pay my bill,pay the bill,"Only with the help of conversation trajectory, can we find and confirm the fix is correct.","Common Sense, Conversation Trajectory","activate
+I'd like to",,Intent Recovery,Fix Wrong Logic,Fix Wrong Logic
+"In a few words, what’s the issue you’re calling about?",account Buy,yes,FIX,Account Balance,account balance,,"General Businesss, Conversation Trajectory","buy
+balance",,Intent Recovery,Fix No-Match error,Fix Wrong Logic
+"In a few words, what’s the issue you’re calling about?",wire size security,yes,FIX,Wireless Security,wireless security,,"General Businesss, Conversation Trajectory","wire size
+wireless",,Intent Recovery,Fix No-Match error,Fix No-Match error
+Do you like to recieve a text message?,yeah no I don't have a,no,FIX,no,No,User corrected his response,"Common Sense, Conversation Trajectory",,Bipolar answer,Intent Recovery,Fix No-Match error,No Impact
+"In a few words, what’s the issue you’re calling about?",it's your fault some store open today,yes,FIX,Is your Folson store open today?,check if the store is open,,"Account Address Info., Conversation Trajectory","fault some
+Folson",,Intent Stablization,Help Future Developments,No Impact
+"How much would you like to pay: the current balance, the past-due amount, or a different amount?",the 122 whatever the fuck it is,yes,FIX,past due,past due,"The user have side talk (side cursing). There is also an ASR error, only find out with conversation trajectory","Expected Options from Prompt, Conversation Trajectory, Common Sense","the 122
+past due",Side talk removal,Intent Recovery,Fix No-Match error,Fix No-Match error
+Does that work for you?,yes no repeat,no,UNSURE,,,Bipolar answer we can not detect preference. Though trajectory conversation to confirm intent is no. We can not detect during runtime. It is safer to mark it unsure.,Common Sense,,,,,
+"In a few words, what’s the issue you’re calling about?",Buy TV is on the wrong language,yes,FIX,My TV is on the wrong lanugage.,TV language setting problems,"Although the intent is clearly language, buy is a sentitive word we want to correct.",Common Sense,"Buy
+My",,Intent Stablization,No Impact,No Impact
+"In a few words, what’s the issue you’re calling about?",no I want to doctor Commodities number,yes,UNSURE,"No, I want to talk to commodities number",,"When the ASR fixed the error, we can tell this is not a side talk, but we can not identify actual user intent.",Common Sense,"doctor
+talk to",,,,
+Do you like to recieve a text message?,yeah we'll text Jeff,yes,KEEP,"Yeah, Well, Text Jeff",Yes,"From the utterance IVR clearly can tell intent is yes, confirmed by trajectory. No need to figure out what exactly user wanted to say.",Common Sense,,,Intent Stablization,No Impact,No Impact
+"Okay. What would you like to do next? You can say “add a service"" or ""remove a service.”",more often,yes,FIX,more options,more options,"This is a popular user choice, though not from the prompt.",Popular User Behavior on Node,"often
+options",,Intent Recovery,Fix No-Match error,Fix No-Match error
+"In a few words, what’s the issue you’re calling about?","I want to find out if XCom Forward, it's it's still available it's 162",yes,KEEP,,Xcom forward program,"Part of the query has asr error but IVR system can clearly determine the intent, is XCom Forward Program",Business Terms,,,Intent Stablization,No Impact,No Impact
+"Okay. What would you like to do next? You can say “add a service"" or ""remove a service.”",right,no,UNSURE,,,,Common Sense,,,,,
+"In a few words, what’s the issue you’re calling about?",ECP Benifits,yes,FIX,ACP Benifits,ACP benifit,"The user is calling about the Affordable Connectivity Program (ACP), a government-subsidized program that has been replaced by XCom Forward Program","Business Terms, Conversation Trajectory","ECP
+ACP",,Intent Stablization,Help Future Developments,No Impact
+Is there anything else I can help you with? Can I end the call?,no need to make an appointment,no,FIX,"No, I need to make an appointment.",make an appointment,The user wants to make an appointment .,"General Businesss, Common Sense",,Missing important punctuation,Intent Stablization,Fix No-Match error,Fix No-Match error
+"In a few words, what’s the issue you’re calling about?",I called several times to have the closed caption moved to a corner and made small smaller it hasn't happened survey and secretly I'd like to remove the closed captions bike,yes,KEEP,,remove close captions,,General Businesss,,,Intent Stablization,No Impact,No Impact
+"In a few words, what’s the issue you’re calling about?",no I'm not moving I just wanted the code a telephone call the service for my motor please,yes,FIX,no I'm not moving I just wanted the code a telephone call the service for my modem please,Modem issues,keyword motor > modem,General Businesss,"motor
+modem",,Intent Stablization,Fix No-Match error,Fix No-Match error
+"In a few words, what’s the issue you’re calling about?",buy Remote won't change the channels on the TV,yes,KEEP,My remote won't change the channels on the TV,remote does can not change channels,,General Businesss,"Buy
+My",,Not Helping,No Impact,No Impact
+"In a few words, what’s the issue you’re calling about?",take a little support,yes,KEEP,technical support,technical support,"With keyword support, current system can accurately handle the request already",Expected Options from Fallback Intents,"take a little
+technical",,Intent Stablization,No Impact,No Impact
+"In a few words, what’s the issue you’re calling about?",but we go support,yes,KEEP,technical support,technical support,"With keyword support, current system can accurately handle the request already",Expected Options from Fallback Intents,"but we go
+technical",,Intent Stablization,No Impact,No Impact
+"In a few words, what’s the issue you’re calling about?",I'm calling about the landline billing down in my driveway it's been down for two weeks now and I haven't had a tech out here Buy,yes,KEEP,,make an appointment for wire down,We are unable what actually user said. But we can tell this is related to appoinment.,General Businesss,,Understanding language,Intent Stablization,No Impact,No Impact
+"In a few words, what’s the issue you’re calling about?",like the core support,yes,KEEP,technical support,technical support,"With keyword support, current system can accurately handle the request already",General Businesss,"like the core
+technical",,Intent Stablization,No Impact,No Impact
+"All right. Which payment method would you like to use: credit card, debit card, or checking account?",jacking,yes,FIX,checking,checking account,,Expected Options from Prompt,"jacking
+checking",,Intent Recovery,Fix No-Match error,Fix No-Match error
+Would you like to make a payment now?,pay bill. Have you done the first time I've heard her tell him it's going to get shut off be quiet for a second job current,yes,FIX,pay bill.,pay bill,Side talk.,"Common Sense, General Businesss",,Side talk removal,Intent Stablization,Fix No-Match error,Fix No-Match error
+"In a few words, what’s the issue you’re calling about?",tree sale on cable line,yes,FIX,Tree fell on cable line.,tree fall on cable line,,"Common Sense, General Businesss","sale
+fell",,Intent Recovery,Fix Wrong Logic,Fix Wrong Logic
+When do you like to make a payment,Jill 6th,yes,FIX,July 6th,July 6th,,"Common Sense, General Businesss",,,Intent Stablization,Fix No-Match error,Fix No-Match error
+"In a few words, what’s the issue you’re calling about?",change the credit card that I am built,yes,KEEP,change the credit card that I am billed,change credit card number,,Common Sense,"built
+billed",,Intent Stablization,No Impact,No Impact
+"In a few words, what’s the issue you’re calling about?",buy remotes not working for the keys,yes,KEEP,my remote is not working for the keys,remote does not work,,Common Sense,,,Intent Stablization,No Impact,No Impact
+"In a few words, what’s the issue you’re calling about?",I need technical support with boys,yes,KEEP,I need technical support with voice,technical support,,Common Sense,,,Intent Stablization,No Impact,No Impact
+Do you want to talk to our virtual assistant?,yes you don't want to talk to them no I don't want to talk online I want to talk to them on the phone,no,FIX,no,No,,Common Sense,,Understanding language,Intent Stablization,Fix No-Match error,Fix No-Match error
+Are you talking about a service in home or in office?,survey thing home,yes,KEEP,service in home,service in home,Keyword home should let the system work,Expected Options from Prompt,,,Intent Stablization,No Impact,No Impact
+"All right. Which payment method would you like to use: credit card, debit card, or checking account?",most of the cult,yes,UNSURE,,,,,,,,,
+"All right. Which payment method would you like to use: credit card, debit card, or checking account?",cuz it's cooked,yes,UNSURE,,,,,,,,,
+"I will end the call today, is it ok?",yes in the last assistant,yes,UNSURE,,,The following conversations showed this is NOT a yes,,,,,,
+What date would you like to make your payment of your past-due balance?,2 3rd,yes,FIX,October 3rd,Octorber 3rd,,"Conversation Trajectory, Common Sense","2
+October",,Intent Stablization,Fix No-Match error,Fix No-Match error
+What date would you like to make your payment of your past-due balance?,John 19,yes,FIX,"June, 19th",June 19th,,"Conversation Trajectory, Common Sense","John 19
+June, 19th",,Intent Stablization,Fix No-Match error,Fix No-Match error
+Is this the account you're calling about?,you crazy bitch yeah it's my fucking account!,no,KEEP,,yes,Understands user intent,,,Remove comment/curse,Intent Stablization,Fix No-Match error,Fix No-Match error
+Are you having problems with your device?,I don't fucking no,yes,FIX,I don't fucking know.,not sure,"This case IVR can mark it as no, similarly, I don't no, is not no",Common Sense,"no
+know",Understanding language,Intent Stablization,Fix Wrong Logic,Fix Wrong Logic
+"In a few words, what’s the issue you’re calling about?",Buy billing,yes,KEEP,my billing,billing,"With billing, the system should already work",,"Buy
+My",,Intent Stablization,No Impact,No Impact
+"In a few words, what’s the issue you’re calling about?",my remote doesn't cannot,no,KEEP,,remote problem,,General Businesss,,Understanding language,Intent Stablization,No Impact,No Impact
+"In a few words, what’s the issue you’re calling about?",buy should be my email want to know if I'm an auto pay,yes,UNSURE,,,,,,,,,
+Is this the account you're calling about?,all right bye okay yes,no,FIX,yes,yes,,Common Sense,,Side talk removal,Intent Stablization,Fix No-Match error,Fix No-Match error
+"In a few words, what’s the issue you’re calling about?",I work about my bill,no,KEEP,,billing,,General Businesss,,,,No Impact,No Impact
+What date would you like to make your payment of your past-due balance?,current do,yes,KEEP,current due,current due,,General Businesss,"do
+due",,Intent Stablization,No Impact,No Impact
+"In a few words, what’s the issue you’re calling about?",problem table I need to talk to Asian,yes,KEEP,"Problem cable, I need to talk to an agent",live agent,,General Businesss,"Asian
+an agent",,Intent Stablization,Fix No-Match error,Fix No-Match error
+Is this the account you're calling about?,please re-read my actors,yes,FIX,please re-read my address,repeat my address,,General Businesss,"actors
+address",,Intent Stablization,Fix No-Match error,Fix No-Match error
+"In a few words, what’s the issue you’re calling about?",down line so payment,no,KEEP,,payment,,General Businesss,,,Not Helping,No Impact,No Impact
+"In a few words, what’s the issue you’re calling about?",add debate my device,yes,FIX,activate my device,device activation,,General Businesss,"add debate
+activate",,Intent Recovery,Fix Wrong Logic,Fix Wrong Logic
+"In a few words, what’s the issue you’re calling about?",the I want to billing department,no,KEEP,,billing department,,,,,,No Impact,No Impact
+Is this the account you're calling about?,what is your name no,no,UNSURE,,,The user did not want no,Conversation Trajectory,,,Intent Stablization,No Impact,No Impact
+Does that still work for you?,cancel it my services are working,no,FIX,Cancel it. My services are working.,cancel appointment,THe user does not want the appointment.,General Businesss,,Missing important punctuation,Intent Recovery,Fix No-Match error,Fix No-Match error
+Do you like to recieve a text message?,I do like to talk to redo the person,no,KEEP,,I want to talk to a real person,,Expected Options from Fallback Intents,,,Intent Stablization,No Impact,No Impact
+What date would you like to make your payment of your past-due balance?,current Dallas,yes,FIX,current balance,current balance,,"Expected Options from Prompt, Popular User Behavior on Node",,,Not Helping,No Impact,No Impact
+Do you like to recieve a text message?,I don't have a a internet thing to do it.,no,UNSURE,,,,,,,,,
+Do you like to recieve a text message?,no you got to stop acting like that behave I'm on the phone,no,PASS,,,,,,,,,
+Do you like to recieve a text message?,have a online I don't have a fucking text a text message,no,FIX,No!,no,,Common Sense,,Understanding language,Intent Recovery,Fix No-Match error,Fix No-Match error
+"In a few words, what’s the issue you’re calling about?",phone calling drink away internet outage,no,FIX,internet outage,internet outage,,General Businesss,,Side talk pass,Not Helping,No Impact,No Impact
+"In a few words, what’s the issue you’re calling about?",remove card of vehicle,yes,KEEP,,remove card,,,,,Not Helping,No Impact,No Impact
+"In a few words, what’s the issue you’re calling about?",only cancel a facts line,yes,KEEP,,cancel a line,,,,,Not Helping,No Impact,No Impact
+"In a few words, what’s the issue you’re calling about?",what’s the issue you’re calling about? no internet,no,FIX,no internet,no internet,,General Businesss,,Prompt loop back,Not Helping,No Impact,No Impact
+Are you calling for technical support?,yes no internet,no,FIX,"Yes, no internet.",yes. I have no internet,,Common Sense,,Bipolar answer,Intent Recovery,Fix Wrong Logic,No Impact
+"How much would you like to pay: the current balance, the past-due amount, or a different amount?",yeah I do,no,UNSURE,,,,,,,,,
+"In a few words, what’s the issue you’re calling about?",pay increase it by Bill,yes,KEEP,pay increase on my bill,bill increased,,General Businesss,,,Not Helping,No Impact,No Impact
+Is this the account you're calling about?,hold on a minute yes,no,FIX,yes,yes,,Common Sense,,Side talk pass,Intent Stablization,Fix No-Match error,Fix No-Match error
+"In a few words, what’s the issue you’re calling about?",hablar como un agente,no,KEEP,Hablar con un agente,talk to agent,,Common Sense,,,Not Helping,No Impact,No Impact
+"In a few words, what’s the issue you’re calling about?",I'm trying to get the you just home you can't talk to me I'm trying to find out how I can get the message,no,PASS,,,,,,,,,
+Is this the account you're calling about?,let me yes yes yes v no fear and no spaces,no,KEEP,,yes,,Common Sense,,,Not Helping,No Impact,No Impact
+"You can say: add new service, technical support, billing and payments, or more options.",mago ciones,yes,FIX,más opciones,more options,,Expected Options from Prompt,,,Intent Recovery,Fix No-Match error,Fix No-Match error
+"In a few words, what’s the issue you’re calling about?",I have a promise box back on,no,UNSURE,,,,,,,,,
+"In a few words, what’s the issue you’re calling about?",buy phone bye-bye Buy Buy,no,FIX,buy phone,phone purchase,,General Businesss,,garbled talk,Intent Stablization,No Impact,No Impact
+"How much would you like to pay: the current balance, the past-due amount, or a different amount?",current + 2 + 2,yes,FIX,past due,past due,"User said current, then changed mind to say past due, and asr error kicked in.","General Businesss, Expected Options from Prompt",,Bipolar answer,Intent Stablization,Fix Wrong Logic,Fix Wrong Logic
+Do you like to recieve a text message?,I don't text I don't have the means to attack,yes,FIX,no,no,,Common Sense,"attack
+text",Understanding language,Intent Recovery,Fix No-Match error,Fix No-Match error
+"In a few words, what’s the issue you’re calling about?",can't you send me can't can't you put me through to them,no,PASS,,,,,,,,,
+Are you talking about a service in home or in office?,service in my home I just want you guys to hear how she says my name cuz she's such a bitch wage record it,no,KEEP,service in my home,service in home,,Expected Options from Prompt,,Side talk pass,Intent Stablization,Fix No-Match error,Fix No-Match error
+Would you like to make a payment now?,"I guess so, can you hold?",no,FIX,yes,yes,,Common Sense,,Understanding language,Intent Stablization,Fix No-Match error,Fix No-Match error
+"In a few words, what’s the issue you’re calling about?",wire there's a block on one of my candles,yes,FIX,Why there is a block on one of my channels?,channel blocked,,General Businesss,,,Intent Recovery,Fix Wrong Logic,Fix Wrong Logic
+"In a few words, what’s the issue you’re calling about?",not that look up F12 hi sent on YouTube and you're going to see what my it keeps shutting down and the sensor goes off and then it says error at 12 so if you look up at 12 on YouTube You're Going to see that,yes,KEEP,,device problem,We have no idea what user actually said but his intent is youtube app.,General Businesss,,,Not Helping,No Impact,No Impact
+Do you like to recieve a text message?,I don't tax,yes,FIX,"No, I don't text",no,,General Businesss,"tax
+text",Understanding language,Not Helping,No Impact,No Impact
+"If you don't need any more help, I will end the call now, is that okay?",no I need help hold on 1 second no,no,KEEP,,"no, don't end the call",,,,,,,
+"In a few words, what’s the issue you’re calling about?",to be change your husband was is broken and I need to see if I can get a new one,yes,PASS,,,,,,,,,
+"In a few words, what’s the issue you’re calling about?",missed service,no,KEEP,,missed service appointment,,,,,,,
+"How much would you like to pay: the current balance, the past-due amount, or a different amount?",a different move,yes,FIX,a different amount,a different amount,,General Businesss,,,Not Helping,No Impact,No Impact

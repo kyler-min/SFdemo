@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guess What They Meant</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <header id="topbar">
+    <div id="scoreboard" hidden>
+      <span>Round <strong id="round-number">1</strong> / <strong id="total-rounds">8</strong></span>
+      <span>Score <strong id="score">0</strong></span>
+      <span>Streak <strong id="streak">0</strong> <span id="flame" hidden aria-label="On fire">🔥</span></span>
+    </div>
+    <div id="toggles">
+      <button type="button" id="mute-toggle" aria-pressed="false">Mute</button>
+      <button type="button" id="bigscreen-toggle" aria-pressed="false">Big screen</button>
+      <button type="button" id="quit-button" hidden>Quit</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="mascot" aria-live="polite">
+      <div id="mascot-face" aria-hidden="true">
+        <span class="robo-antenna"></span>
+        <div class="robo-head">
+          <span class="robo-eye left"></span>
+          <span class="robo-eye right"></span>
+          <span class="robo-mouth"></span>
+        </div>
+        <span class="robo-ear left"></span>
+        <span class="robo-ear right"></span>
+      </div>
+      <span id="mascot-quip">Ready to decode some caller chaos?</span>
+    </div>
+
+    <section id="intro" class="phase">
+      <h1>Guess What They Meant</h1>
+      <p>The caller said something odd. What did they really mean?</p>
+      <ol id="how-to-play">
+        <li>📞 You see what the caller was asked and what the robot ear heard.</li>
+        <li>🤔 Shout out your guess: what did they really mean?</li>
+        <li>🎬 The presenter reveals how the AI figured it out.</li>
+        <li>🏆 Right guess scores a point. A streak sets you on fire!</li>
+      </ol>
+      <div class="round-config">
+        <label for="round-count">Rounds</label>
+        <input type="number" id="round-count" value="8" min="1" max="50" step="1" inputmode="numeric">
+      </div>
+      <button type="button" id="start-button" class="primary">Start</button>
+    </section>
+
+    <section id="question" class="phase" hidden>
+      <div class="bubble" id="prompt"></div>
+      <p class="label">The speech recognizer heard:</p>
+      <div class="utterance-line"><p id="utterance" class="glitch" data-text=""></p></div>
+      <label for="guess-input" class="label">Your guess</label>
+      <input type="text" id="guess-input" autocomplete="off" placeholder="What did the caller mean?">
+      <button type="button" id="reveal-button" class="primary">Reveal</button>
+    </section>
+
+    <section id="reveal" class="phase" hidden>
+      <div id="your-guess" class="your-guess">
+        <span class="label">You typed:</span>
+        <strong id="your-guess-text"></strong>
+      </div>
+      <div id="reveal-panel"></div>
+      <button type="button" id="skip-button">Skip animation</button>
+    </section>
+
+    <section id="judge" class="phase" hidden>
+      <p class="judge-question" id="judge-question">Is your guess right?</p>
+      <div class="judge-buttons">
+        <button type="button" id="right-button" class="good">Guessed Right</button>
+        <button type="button" id="wrong-button" class="bad">Guessed Wrong</button>
+      </div>
+    </section>
+
+    <section id="final" class="phase" hidden>
+      <h2>🎉 Game over! 🎉</h2>
+      <p>Final score: <strong id="final-score">0</strong></p>
+      <p>Best streak: <strong id="final-best-streak">0</strong></p>
+      <div id="final-stats"></div>
+      <h3>What this means for IVR</h3>
+      <p id="takeaway">Phone robots (IVRs) use speech recognition, and it often mishears callers. The AI recovered what callers meant by using the prompt, the conversation context, sound-alike words and knowledge of the business. That helps callers reach the right place faster.</p>
+      <button type="button" id="restart-button" class="primary">Play again</button>
+    </section>
+
+    <div id="error-area" role="alert" hidden>
+      <p id="error-message">Something went wrong.</p>
+      <button type="button" id="retry-button">Retry</button>
+    </div>
+  </main>
+
+  <div id="womp" hidden aria-hidden="true">womp womp 🎺</div>
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+  <script type="module" src="/static/js/main.js"></script>
+</body>
+</html>

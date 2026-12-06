@@ -1,0 +1,576 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Scaffold the backend project and data models": [
+      {
+        "executionId": "7d941b7a-3395-41bd-a95a-bbaea20b5dd2",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796572774195
+      },
+      {
+        "executionId": "7d941b7a-3395-41bd-a95a-bbaea20b5dd2",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796572780793
+      },
+      {
+        "executionId": "7d941b7a-3395-41bd-a95a-bbaea20b5dd2",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796572886406
+      }
+    ],
+    "1.2 Implement the CSV loader and `/health`": [
+      {
+        "executionId": "7d941b7a-3395-41bd-a95a-bbaea20b5dd2",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796572775106
+      }
+    ],
+    "1.3 Write unit tests for the loader": [
+      {
+        "executionId": "7d941b7a-3395-41bd-a95a-bbaea20b5dd2",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796572775179
+      }
+    ],
+    "1.4 Write property tests for the loader": [
+      {
+        "executionId": "7d941b7a-3395-41bd-a95a-bbaea20b5dd2",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796572775219
+      }
+    ],
+    "2.1 Implement reasoning steps and the question/reveal endpoints": [
+      {
+        "executionId": "7d941b7a-3395-41bd-a95a-bbaea20b5dd2",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796572775264
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573304176
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573404114
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573528731
+      }
+    ],
+    "2.2 Write unit tests for the Game API": [
+      {
+        "executionId": "7d941b7a-3395-41bd-a95a-bbaea20b5dd2",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796572775307
+      }
+    ],
+    "2.3 Write property tests for the Game API": [
+      {
+        "executionId": "7d941b7a-3395-41bd-a95a-bbaea20b5dd2",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796572775347
+      }
+    ],
+    "3.1 Scaffold the Vite React TypeScript app": [
+      {
+        "executionId": "7d941b7a-3395-41bd-a95a-bbaea20b5dd2",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796572775405
+      },
+      {
+        "executionId": "7d941b7a-3395-41bd-a95a-bbaea20b5dd2",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796572781349
+      }
+    ],
+    "3.2 Implement the game reducer": [
+      {
+        "executionId": "7d941b7a-3395-41bd-a95a-bbaea20b5dd2",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796572775444
+      }
+    ],
+    "3.3 Build the basic game components and wire the App": [
+      {
+        "executionId": "7d941b7a-3395-41bd-a95a-bbaea20b5dd2",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796572775482
+      }
+    ],
+    "3.4 Write unit tests for the reducer and score logic": [
+      {
+        "executionId": "7d941b7a-3395-41bd-a95a-bbaea20b5dd2",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796572775536
+      }
+    ],
+    "3.5 Write property tests for the reducer": [
+      {
+        "executionId": "7d941b7a-3395-41bd-a95a-bbaea20b5dd2",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796572775578
+      }
+    ],
+    "3.6 Write a component test for the phase flow": [
+      {
+        "executionId": "7d941b7a-3395-41bd-a95a-bbaea20b5dd2",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796572775621
+      }
+    ],
+    "4.1 Implement the RevealPanel component": [
+      {
+        "executionId": "7d941b7a-3395-41bd-a95a-bbaea20b5dd2",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796572775662
+      }
+    ],
+    "4.2 Handle Trick Rounds and missing fields in the reveal": [
+      {
+        "executionId": "7d941b7a-3395-41bd-a95a-bbaea20b5dd2",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796572775699
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573304445
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573878128
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573949971
+      }
+    ],
+    "4.3 Write render tests for the RevealPanel": [
+      {
+        "executionId": "7d941b7a-3395-41bd-a95a-bbaea20b5dd2",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796572775738
+      }
+    ],
+    "4.4 Write property test for clue chips": [
+      {
+        "executionId": "7d941b7a-3395-41bd-a95a-bbaea20b5dd2",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796572775774
+      }
+    ],
+    "5.1 Add the Mascot and visual styling": [
+      {
+        "executionId": "7d941b7a-3395-41bd-a95a-bbaea20b5dd2",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796572775815
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573304513
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573953463
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796574187216
+      }
+    ],
+    "5.2 Add effects, streak flame, mute and big-screen mode": [
+      {
+        "executionId": "7d941b7a-3395-41bd-a95a-bbaea20b5dd2",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796572775853
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573304555
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796574190508
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796574296955
+      }
+    ],
+    "5.3 Write tests for effects, mute and layout": [
+      {
+        "executionId": "7d941b7a-3395-41bd-a95a-bbaea20b5dd2",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796572775887
+      }
+    ],
+    "5.4 Write property test for the streak flame": [
+      {
+        "executionId": "7d941b7a-3395-41bd-a95a-bbaea20b5dd2",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796572775932
+      }
+    ],
+    "6.1 Implement the intro screen and round-count configuration": [
+      {
+        "executionId": "7d941b7a-3395-41bd-a95a-bbaea20b5dd2",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796572775987
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573304637
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796574300611
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796574514383
+      }
+    ],
+    "6.2 Implement the final screen and statistics": [
+      {
+        "executionId": "7d941b7a-3395-41bd-a95a-bbaea20b5dd2",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796572776025
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573304668
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796574516934
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796574835482
+      }
+    ],
+    "6.3 Write tests for the intro and final screens": [
+      {
+        "executionId": "7d941b7a-3395-41bd-a95a-bbaea20b5dd2",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796572776060
+      }
+    ],
+    "6.4 Write property test for final statistics": [
+      {
+        "executionId": "7d941b7a-3395-41bd-a95a-bbaea20b5dd2",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796572776095
+      }
+    ],
+    "7.1 Serve the built frontend from FastAPI": [
+      {
+        "executionId": "7d941b7a-3395-41bd-a95a-bbaea20b5dd2",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796572776129
+      }
+    ],
+    "7.2 Add the Vite dev proxy, run script and README": [
+      {
+        "executionId": "7d941b7a-3395-41bd-a95a-bbaea20b5dd2",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796572776169
+      }
+    ],
+    "7.3 Write the packaging smoke test": [
+      {
+        "executionId": "7d941b7a-3395-41bd-a95a-bbaea20b5dd2",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796572776209
+      }
+    ],
+    "1.2 Trim requirements.txt and extend the models": [
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573304030
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573307600
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573328673
+      }
+    ],
+    "1.3 Implement the CSV loader and `/health`": [
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573304089
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573331171
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573400632
+      }
+    ],
+    "1.4 Write pytest tests for the loader": [
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573304128
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573403523
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573528576
+      }
+    ],
+    "2.2 Write pytest tests for the Game API": [
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573304222
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573531971
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573590179
+      }
+    ],
+    "3.1 Replace the old frontend with the static page skeleton": [
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573304258
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573532867
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573590790
+      }
+    ],
+    "3.2 Implement the pure game logic module": [
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573304295
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573593295
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573622795
+      }
+    ],
+    "3.3 Build the basic game loop in the page": [
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573304336
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573624958
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573702794
+      }
+    ],
+    "3.4 Write pytest checks for the static frontend": [
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573304375
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573706740
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573875115
+      }
+    ],
+    "4.1 Implement the animated reveal in ui.js": [
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573304410
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573707347
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573875795
+      }
+    ],
+    "4.3 Write pytest tests for the reveal data behind the animation": [
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573304479
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573952796
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796574186491
+      }
+    ],
+    "5.3 Write pytest checks for the effects and styling assets": [
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573304603
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796574299960
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796574513566
+      }
+    ],
+    "6.3 Write pytest checks for the intro and final screens": [
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573304704
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796574838299
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796574867954
+      }
+    ],
+    "7.1 Add the run script and README": [
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573304740
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796574838905
+      },
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796574868198
+      }
+    ],
+    "7.2 Write the packaging smoke test": [
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573304774
+      }
+    ],
+    "8. Final checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573304807
+      }
+    ],
+    "1. Backend skeleton and CSV loader": [
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573528660
+      }
+    ],
+    "2. Game API": [
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573590238
+      }
+    ],
+    "3. Plain-JS core game loop": [
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796573875184
+      }
+    ],
+    "4. Animated reasoning reveal and Trick Rounds": [
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796574186585
+      }
+    ],
+    "5. Game show look and feel": [
+      {
+        "executionId": "b8e2b8a9-eff1-4fb2-9ae5-245232b54623",
+        "chatSessionId": "sess_293036dc-54ab-4f0d-977d-db6616991e2c",
+        "timestamp": 1796574513616
+      }
+    ]
+  }
+}
