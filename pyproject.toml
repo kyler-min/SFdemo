@@ -1,0 +1,13 @@
+[project]
+name = "guess-what-they-meant"
+version = "1.0.0"
+description = "Science fair game about IVR ASR autocorrection"
+requires-python = ">=3.10"
+# Only what the server needs at runtime. Test tools stay in backend/requirements.txt.
+dependencies = [
+    "fastapi==0.115.6",
+]
+
+# Vercel: the FastAPI app lives in backend/app/main.py, not in a default location.
+[tool.vercel]
+entrypoint = "backend.app.main:app"
